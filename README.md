@@ -1,4 +1,2 @@
-This is group project Undertaken while the training in Solitaire Infosys in AO/ML
-
-To run the file: USE 
-py main.py
+This is a group project undertaken during training at Solitaire Infosys in AI/ML.
+To run the project, use: python main.py.
